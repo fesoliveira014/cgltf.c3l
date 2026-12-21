@@ -2,6 +2,7 @@
   "provides": "cgltf",
   "sources": [ "src/**" ],
   "c-sources": [ "csrc/cgltf.c" ],
+  "cflags": "-O2",
   "targets": {
     "linux-x64": {
       "link-args": [],
